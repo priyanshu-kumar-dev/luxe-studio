@@ -1,62 +1,122 @@
-# LUXE Studio
+# ✨ LUXE STUDIO
+### Beauty • Style • Confidence
 
-A multi-page salon, grooming, and spa web application built with **React**, **Vite**, **Tailwind CSS**, and **React Router** (`react-router-dom`), styled around a dark obsidian (`#0b0a09` / `#090807`) and champagne gold (`#d4af6a` / `#e8cc99`) theme with `₹` pricing and `lucide-react` icons.
+<p align="center">
+  <img src="./frontend/public/luxe-studio-preview.png" alt="LUXE STUDIO Website Preview" width="100%" />
+</p>
 
-Designed for campus and local visitors to explore services, book appointments, check studio information and directions, and navigate across pages smoothly.
+<p align="center">
+  A premium and responsive unisex salon website built with React and Tailwind CSS.
+</p>
 
----
-
-## Pages & Routes (`AppRoutes.jsx`)
-
-- **`/` (`Home.jsx`):** Hero showcase, studio timings, featured/signature grooming & spa packages, and quick navigation to services and booking.
-- **`/men` (`Men.jsx`):** Men's grooming services with category filtering, pricing in `₹`, duration details, image fallback handling, and booking navigation.
-- **`/women` (`Women.jsx`):** Women's styling, skin, and spa services with category filtering, pricing in `₹`, duration details, image fallback handling, and booking navigation.
-- **`/services` (`Services.jsx`):** Combined or general services overview page.
-- **`/booking` (`Booking.jsx`):** Appointment booking form with service selection, date and time slot selection, guest contact details, booking reference generation (`LX-XXXXXX`), and `localStorage` persistence.
-- **`/about` (`About.jsx`):** Brand story, studio standards, and campus salon overview.
-- **`/contact` (`Contact.jsx`):** Contact inquiry form (`localStorage` saved), studio contact details (address, phone, email, opening hours) with copy actions, and Google Maps link.
-- **`/login` & `/signup` (`Login.jsx`, `Signup.jsx`):** User sign-in and account registration views.
-
----
-
-## Tech Stack
-
-- **Frontend:** React, Vite
-- **Styling:** Tailwind CSS
-- **Routing:** `react-router-dom`
-- **Icons:** `lucide-react`
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Status-In_Development-gold?style=for-the-badge" />
+</p>
 
 ---
 
-## Folder Structure
+## 💎 About The Project
+
+**LUXE STUDIO** is a modern unisex salon website designed to provide customers with a premium online experience.
+
+The website combines elegant design, smooth navigation and convenient appointment booking features to make salon services easier to explore and book.
+
+## ✨ Features
+
+- 🖤 Premium black and gold design
+- 📱 Responsive website layout
+- 💇 Men & Women salon sections
+- ✂️ Services listing and filtering
+- 📅 Appointment booking interface
+- 👨‍🎨 Stylist selection
+- 📩 Contact and inquiry form
+- ⚡ Smooth navigation
+- 🎨 Modern UI and animations
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Tailwind CSS | Styling |
+| JavaScript | Functionality |
+| React Router | Page navigation |
+| Lucide React | Icons |
+| Vite | Development environment |
+
+## 📂 Project Structure
 
 ```text
-src/
-├── assets/
-│   ├── hero.png
-│   ├── react.svg
-│   └── vite.svg
-├── components/
-│   ├── Features.jsx
-│   ├── Footer.jsx
-│   ├── Hero.jsx
-│   ├── Logo.jsx
-│   ├── Navbar.jsx
-│   └── SalonCategories.jsx
-├── data/
-├── pages/
-│   ├── About.jsx
-│   ├── Booking.jsx
-│   ├── Contact.jsx
-│   ├── Home.jsx
-│   ├── Login.jsx
-│   ├── Men.jsx
-│   ├── Services.jsx
-│   ├── Signup.jsx
-│   └── Women.jsx
-├── routes/
-│   └── AppRoutes.jsx
-├── App.css
-├── App.jsx
-├── index.css
-└── main.jsx
+luxe-studio/
+│
+├── frontend/
+│   ├── public/
+│   │   └── luxe-studio-preview.png
+│   │
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── routes/
+│   │   ├── assets/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   ├── package.json
+│   └── index.html
+│
+└── README.md
+```
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/priyanshu-kumar-dev/luxe-studio.git
+```
+
+**2. Navigate to frontend**
+
+```bash
+cd luxe-studio/frontend
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in your terminal.
+
+## 🎯 Project Goal
+
+The goal of LUXE STUDIO is to create a premium digital salon experience where customers can explore services, discover salon offerings and use an online appointment booking interface.
+
+## 👨‍💻 Developer
+
+**Priyanshu Kumar**
+
+- GitHub: [@priyanshu-kumar-dev](https://github.com/priyanshu-kumar-dev)
+- Project: [LUXE STUDIO](https://github.com/priyanshu-kumar-dev/luxe-studio)
+
+---
+
+<p align="center">
+  Made with ❤️ using React
+</p>
+
+<p align="center">
+  ⭐ If you like this project, consider giving it a star!
+</p>
