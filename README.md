@@ -1,3 +1,4 @@
+
 # ✨ LUXE STUDIO
 
 <p align="center">
@@ -10,6 +11,10 @@
 
 <p align="center">
   A Premium Unisex Salon & Online Appointment Booking Experience.
+</p>
+
+<p align="center">
+  <b>Your Style. Your Confidence. Your Experience.</b>
 </p>
 
 <p align="center">
@@ -33,15 +38,23 @@
 
 **LUXE STUDIO – The Art of Beauty**
 
-LUXE STUDIO is a premium unisex salon website designed to deliver a modern and luxurious online experience.
+LUXE STUDIO is a premium unisex salon website designed to deliver an elegant, modern and seamless beauty experience.
 
-Our platform allows customers to explore men's and women's salon services, discover professional styling options and book appointments online without waiting in long queues.
+The platform allows customers to explore men's and women's salon services, discover professional styling options and book appointments online without waiting in long queues.
+
+Our goal is to combine luxury, convenience and technology into one beautiful experience.
 
 **Your Style, Our Passion.**
 
+---
+
 ## 🖤 Homepage Preview
 
-The homepage introduces the salon with a premium hero section, service categories, customer benefits and an elegant footer.
+<p align="center">
+  <img src="frontend/public/luxe-studio-preview.png" alt="LUXE STUDIO Homepage" width="100%" />
+</p>
+
+The homepage features an elegant luxury-inspired design with premium visuals, service categories, customer benefits and a modern navigation experience.
 
 ### Main Navigation
 
@@ -55,53 +68,67 @@ The homepage introduces the salon with a premium hero section, service categorie
 - Sign Up
 - Book Now
 
-## ✨ Main Features
+---
 
-- Premium black and gold luxury design
-- Responsive user interface
-- Separate Men and Women sections
-- Men's and Women's salon services
-- Online appointment booking interface
-- Easy service exploration
-- Contact and inquiry section
-- Login and Sign Up navigation
-- Modern navigation and smooth user experience
+## ✨ Features
+
+- 🖤 Premium black and gold luxury design
+- 📱 Fully responsive user interface
+- 💇 Separate Men and Women sections
+- ✂️ Detailed salon service categories
+- 📅 Online appointment booking interface
+- 👤 Login and Sign Up navigation
+- 🎨 Modern and elegant user experience
+- ⚡ Fast development with Vite
+- 🧭 Smooth navigation using React Router
+- 📩 Contact and inquiry section
+
+---
 
 ## 💇 Services
 
-### For Him – Men's Grooming
+### 👨 For Him – Men's Grooming
 
 - Precision Haircut
 - Beard Sculpting
 - Hair Spa
+- Hair Styling
 - Men's Grooming
 
-### For Her – Women's Styling
+### 👩 For Her – Women's Styling
 
 - Signature Hair Styling
 - Luxury Facial
 - Bridal Makeup
+- Hair Spa
 - Beauty & Personal Care
+
+---
 
 ## 🌟 Why Choose LUXE STUDIO?
 
 | Feature | Description |
 |---|---|
 | Easy Booking | Book appointments in just a few clicks |
-| Trusted & Safe | Your data, our priority |
 | Expert Stylists | Professional salon experts |
-| 24/7 Support | We're here to help |
+| Premium Experience | Luxury services and elegant atmosphere |
+| Trusted & Safe | Customer-focused experience |
+| Responsive Design | Accessible across different devices |
+
+---
 
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
 |---|---|
-| React.js | Frontend development |
-| Tailwind CSS | Responsive styling |
-| JavaScript | Application functionality |
+| React.js 19 | Frontend development |
+| Tailwind CSS 4 | Responsive styling |
+| JavaScript ES6+ | Application functionality |
 | React Router | Navigation and routing |
-| Lucide React | Icons |
+| Lucide React | Modern icons |
 | Vite | Development and build tool |
+
+---
 
 ## 📸 Website Sections
 
@@ -109,11 +136,14 @@ The homepage introduces the salon with a premium hero section, service categorie
 |---|---|
 | Home | Main landing page and hero section |
 | Men | Men's grooming and salon services |
-| Women | Women's styling and salon services |
+| Women | Women's styling and beauty services |
 | Services | Explore available salon services |
 | About | Learn about LUXE STUDIO |
 | Contact | Contact and inquiry information |
 | Booking | Appointment booking interface |
+| Login / Sign Up | User authentication interface |
+
+---
 
 ## 🚀 Installation
 
@@ -125,7 +155,7 @@ Follow these steps to run the project locally.
 git clone https://github.com/priyanshu-kumar-dev/luxe-studio.git
 ```
 
-**2. Open the frontend folder**
+**2. Navigate to the frontend folder**
 
 ```bash
 cd luxe-studio/frontend
@@ -143,7 +173,11 @@ npm install
 npm run dev
 ```
 
+**5. Open in browser**
+
 Open the local URL displayed in your terminal.
+
+---
 
 ## 📁 Project Structure
 
@@ -168,13 +202,34 @@ luxe-studio/
 └── README.md
 ```
 
+---
+
+## 🔮 Future Improvements
+
+- Backend API integration
+- User authentication and authorization
+- Real-time appointment availability
+- Online payment integration
+- Admin dashboard
+- Booking management system
+- Email and booking notifications
+
+---
+
 ## 👨‍💻 Developer
 
 **Priyanshu Kumar**
 
-GitHub: [@priyanshu-kumar-dev](https://github.com/priyanshu-kumar-dev)
+Computer Science Undergraduate | Full Stack Developer
 
-Project Repository: [LUXE STUDIO](https://github.com/priyanshu-kumar-dev/luxe-studio)
+<p>
+  <a href="https://github.com/priyanshu-kumar-dev">
+    <img src="https://img.shields.io/badge/GitHub-Priyanshu_Kumar-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+**Project Repository:**  
+https://github.com/priyanshu-kumar-dev/luxe-studio
 
 ---
 
@@ -194,10 +249,6 @@ Project Repository: [LUXE STUDIO](https://github.com/priyanshu-kumar-dev/luxe-st
 
 <p align="center">
   © 2026 LUXE STUDIO. All Rights Reserved.
-</p>
-
-<p align="center">
-  Privacy • Terms
 </p>
 
 <p align="center">
